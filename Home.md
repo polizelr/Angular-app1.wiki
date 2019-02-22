@@ -1,1 +1,1 @@
-Welcome to the AngularTeste wiki!
+Welcome to the Angular wiki!
