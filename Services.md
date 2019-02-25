@@ -22,3 +22,5 @@ Serviços são classes comuns com objetivos bem definidos que visam atender algu
   }
 
 ``` 
+
+obs: utilizando o *provider*, o serviço estará disponível tanto para o componente quanto para os filhos desse componente 
